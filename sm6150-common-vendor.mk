@@ -175,7 +175,6 @@ PRODUCT_PACKAGES += \
     librice \
     libsmwrapper \
     libstagefright_soft_ac4dec \
-    libstagefright_soft_ddpdec \
     libswvdec \
     libvppclient \
     capi_v2_aptX_CLHDAD_Encoder \
